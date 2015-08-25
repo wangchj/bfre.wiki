@@ -1,0 +1,26 @@
+- Layout and theme change
+    - Site structure change?
+    - Page layout changes
+        - Above the Fold: important information should be at the top of the page.
+        - Use semantic markup: H1, H2, H3, etc
+    - Review URL scheme: properties/date/georgia-vineyard-for-sale
+    - Include location information (coordinates, state, city) on the property page    
+    - Provide a more readable layout with bigger font
+- Page meta-data changes
+    - Allow more descriptive title per page
+        - Does this mean that allow admin to specify page title when adding a property?
+        - Or just use the 'Property Headline' as page title?
+    - Allow more descriptive description per page.
+        - This should probably be taken from 'Property Description' field.
+    - Allow admin to add keyword for each property
+        - This will be added to the meta-keyword field
+- Promotion using social networks
+    - Sign up for social networks: Facebook, Reddit, twitter
+    - Post property updates on social networks
+    - Find social network groups for buying and selling properties
+    - Post as many links as possible
+- Research and analytics
+    - Search our own site
+    - Use Google Trend tool
+    - Use tools to find keywords
+- Try Pay Per Click (PPC) advertisement
